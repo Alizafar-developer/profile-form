@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    background-color: black;
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    border-radius: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+
+}
+
+input{
+    height: 30px;
+    border-radius: 6px;
+    border: none;
+}
+
+button{
+    height: 30px;
+    width: 60px;
+    font-weight: bolder;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(71, 71, 236);
+    color: white;
+
+
+}
+
+button:hover{
+    background-color: blue;
+}
