@@ -1,85 +1,61 @@
-*{
-    margin: 0;
-    padding: 0; 
-    font-family: sans-serif;
+.login {
+    height: 500px;
+    width: 500px;
+    margin-top: 200px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: #622B14;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+     
+}
+
+.login h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E4D6A9;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+
+}
+
+.login input {
+    height: 30px;
+    width: 200px;
+    margin-left: 150px;
+    color: #622B14;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    
+}
+
+.login button {
+    width: 100px;
+    height: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 38%;
+    background-color: #E4D6A9;
+    color: #622B14;   
+    border: none;
+}
+
+.login button:hover {
+    background-color: #C9B380;
+    color: #622B14;
+    cursor: pointer;
+}
+
+.login button:active {
+    background-color: #E4D6A9;
+    color: #622B14;
 }
 
 body {
-    background-color: #434E78;
-    color: #a9c7ff;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 60px;
-    
-}
-
-
-.goggle {
-    font-size: 92px;
-    
-}
-
-.input input{
-    width: 746px;
-    height: 48px;
-    border-radius: 25px;
-    border: none;
-    background-color: #ffffff;
-}
-
-.box {
-    height: 120px;
-    width: 700px;
-    display: flex;
-    justify-content: space-evenly;
-    background-color: #434E78; 
-}
-
-.content {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin-top: 100px;
-    color: white;
-
-}
-
-.box1 {
-    height: 80px;
-    width: 80px;
-    border-radius: 50%;
-    background-color: rgb(26, 24, 24);
-    background-image: url(youtube.png);
-    background-size: cover;
-    cursor: pointer;
-    
-}
-
-.box2 {
-    height: 80px;
-    width: 80px;
-    border-radius: 50%;
-    background-color: rgb(26, 24, 24);
-    background-image: url(facebook.png);
-    background-size: cover;
-    cursor: pointer;
-    
-}
-
-.box3 {
-    height: 80px;
-    width: 80px;
-    border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 25px;
-    color: white;
-    background-color: rgb(26, 24, 24);
-    background-size: cover;
-    cursor: pointer;
+    background-color: #995F2F;
 }
+
