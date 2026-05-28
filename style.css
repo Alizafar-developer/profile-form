@@ -1,61 +1,80 @@
-.login {
-    height: 500px;
-    width: 500px;
-    margin-top: 200px; 
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    background-color: #622B14;
-    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
-     
-}
-
-.login h1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #E4D6A9;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-
-}
-
-.login input {
-    height: 30px;
-    width: 200px;
-    margin-left: 150px;
-    color: #622B14;
-    border-radius: 6px;
-    font-size: 14px;
-    font-weight: bold;
-    
-}
-
-.login button {
-    width: 100px;
-    height: 25px;
-    font-size: 15px;
-    font-weight: bold;
-    margin-left: 38%;
-    background-color: #E4D6A9;
-    color: #622B14;   
-    border: none;
-}
-
-.login button:hover {
-    background-color: #C9B380;
-    color: #622B14;
-    cursor: pointer;
-}
-
-.login button:active {
-    background-color: #E4D6A9;
-    color: #622B14;
+* {
+    margin: 0;
+    padding: 0;
 }
 
 body {
+    background-color: #76ABAE;
+}
+
+header {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    height: 80vh;
+    
+}
+
+.game {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #995F2F;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    height: 75vmin;
+    width: 80vmin;
+    gap: 8px;
+    
+   
+
 }
 
+.box {
+    height: 20vmin;
+    width: 20vmin;
+    border: none;
+    background-color: #FF5722;
+    color: #F5F5F5;
+    font-size: 6rem;
+    box-shadow: 0px 0px 1px 1px black; 
+}
+
+.reset-btn {
+    margin-left: 47vw;
+    height: 40px;
+    width: 80px;
+    background-color: #303841;
+    color: #F5F5F5;
+    border: none;
+    font-size: 1.2rem;
+}
+
+.msg-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+    height: 30vmin;
+}
+
+#msg {
+    font-size: 5vmin;
+}
+
+.new-btn {
+    height: 40px;
+    width: 80px;
+    background-color: #303841;
+    color: #F5F5F5;
+    border: none;
+    font-size: 1rem;
+}
+
+.hide {
+    display: none;
+}

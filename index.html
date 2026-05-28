@@ -6,13 +6,32 @@
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>  
-    <div class="login">
-        <h1>Login</h1>
-        <input type="text" placeholder="Username">
-        <input type="password" placeholder="Password">
-        <button>CHANGE</button>
+<body> 
+    <div class="msg-container hide">
+        <p id="msg"></p>
+        <button class="new-btn">new game</button>
     </div>
+    
+    <header>
+        <h1>Tic Tac Toe</h1>
+    </header>
+    <main>
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+
+        </div>
+        <button class="reset-btn">Reset</button>
+    </main>
 </body>
 <script src="script.js"></script>
 </html>
