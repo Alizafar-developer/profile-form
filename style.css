@@ -4,77 +4,91 @@
 }
 
 body {
-    background-color: #76ABAE;
+    background-color: #FDEB9E;
 }
 
-header {
-    text-align: center;
-}
-
-.container {
-    display: flex;
-    justify-content: center;
-    height: 80vh;
-    
-}
-
-.game {
+#heading {
+    height: 5rem;
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
-    margin-top: 20px;
-    height: 75vmin;
-    width: 80vmin;
-    gap: 8px;
+    background-color: #06202B;
+    color: #7AE2CF;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin-top: 8rem;
+}
+
+.choice {
+    height: 100px;
+    width: 100px;
+    transform: scale(1.5);
+}
+
+.choice:hover {
+    transform: scale(1.8);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+
+}
+
+.choice:active {
+    transform: scale(1.5);
+    transition: transform 0.3s ease;
+}
+
+img {
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.board-score {
+    display: flex;
+    justify-content: center;
+    margin-top: 10rem;
+    gap: 3rem;
+    color: #077A7D;
+
+}
+
+.board-score .user p {
+    font-size: 2rem;
+    padding-left: 3rem;
     
-   
-
 }
 
-.box {
-    height: 20vmin;
-    width: 20vmin;
-    border: none;
-    background-color: #FF5722;
-    color: #F5F5F5;
-    font-size: 6rem;
-    box-shadow: 0px 0px 1px 1px black; 
-}
-
-.reset-btn {
-    margin-left: 47vw;
-    height: 40px;
-    width: 80px;
-    background-color: #303841;
-    color: #F5F5F5;
-    border: none;
-    font-size: 1.2rem;
+.board-score .computer p {
+    font-size: 2rem;
+    padding-left: 4.8rem;
 }
 
 .msg-container {
     display: flex;
     justify-content: center;
+    margin-top: 5rem;
+}
+
+.msg {
+    background-color: #06202B;
+    color: #FDEB9E;
+    height:  60px;
+    width: 20rem;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
     align-items: center;
-    flex-direction: column;
-    gap: 20px;
-    margin-top: 20px;
-    height: 30vmin;
-}
+};
 
-#msg {
-    font-size: 5vmin;
-}
+.btn-reset {
+    background-color: #111844;
+    color: #4B5694;
 
-.new-btn {
-    height: 40px;
-    width: 80px;
-    background-color: #303841;
-    color: #F5F5F5;
-    border: none;
-    font-size: 1rem;
-}
-
-.hide {
-    display: none;
 }

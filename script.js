@@ -1,93 +1,53 @@
-let btnPaterns = document.querySelectorAll(".box");
-let msgcontainer = document.querySelector(".msg-container");
-let msg = document.querySelector("#msg");
-let newbtngame = document.querySelector(".new-btn");
-let resetbtn = document.querySelector(".reset-btn");
+let userscore = 0;
+let computerscore = 0;
 
-let mode = "O";
-let count = 0;
-let gameover = false;
+const userScorepara = document.querySelector("#user-score");
+const computerScorepara = document.querySelector("#computer-score");
+const choices = document.querySelectorAll('.choice');
+const msg = document.querySelector('.msg');
 
-const reset = () => {
-    mode = "O";
-    enable();
-    count = 0;
-    gameover = false;
-    msgcontainer.classList.add("hide");
+const computerScore = () => {
+    const options = ['rock', 'paper', 'scissors'];
+    const randomIndex = Math.floor(Math.random() * options.length);
+    return options[randomIndex];
 };
 
-const winPaterns = [
-    [0, 1, 2],
-    [0, 3, 6],
-    [0, 4, 8],
-    [1, 4, 7],
-    [2, 5, 8],
-    [2, 4, 6],
-    [3, 4, 5],
-    [6, 7, 8],
-];
+const gamedraw = () => {
+    msg.textContent = "GAME WAS A DRAW!";
+    msg.style.color = "white";
+    msg.style.backgroundColor = "blue";
+    msg.style.fontSize = "1.5rem";
+};
 
 
-btnPaterns.forEach(function(button) {
-    button.addEventListener("click", function () {
-        if (mode === "O") {
-            button.textContent = "O";
-            button.style.color = "#76ABAE";
-            mode = "X";
-        } else {
-            button.textContent = "X";
-            button.style.color = "#303841";
-            mode = "O";
-        };
-        button.disabled = true;
-        count++;
-        checkwin();
 
-        if (count == 9 && !gameover) {
-            msg.innerText = "Match draw";
-            msgcontainer.classList.remove("hide");
-        }
+const playgame = (userchoice) => {
+    console.log("user choice = ", userchoice);
+    const computerchoice = computerScore();
+    console.log("computer choice = ", computerchoice);
+    if (userchoice === 'rock' && computerchoice === 'scissors' || userchoice === 'paper' && computerchoice === 'rock' || userchoice === 'scissors' && computerchoice === 'paper'){
+        userscore++;
+        userScorepara.textContent = userscore;  
+        msg.textContent = `you win! yours ${userchoice} Beats ${computerchoice}`;
+        msg.style.color = "white";
+        msg.style.backgroundColor = "green";
+        msg.style.fontSize = "1.5rem";
+    } else if (userchoice === computerchoice) {
+        gamedraw();
+    } else {
+        computerscore++;
+        computerScorepara.textContent = computerscore;
+        msg.textContent = `you lose! yours ${userchoice} Loses to ${computerchoice}`;
+        msg.style.color = "white";
+        msg.style.backgroundColor = "red";
+        msg.style.fontSize = "1.5rem";
+    }
+};
 
-   
+choices.forEach(choice => {
+    choice.addEventListener('click', () => {
+        const userChoice = choice.getAttribute('id');
+        playgame(userChoice);
     });
 });
 
-const showwinner = (winner) => {
-    msg.innerText = `Congratulation, winner is ${winner}`;
-    msgcontainer.classList.remove("hide");
-    disable();
-    gameover = true;
-};
-
-const checkwin = () => {
-    for (let paterns of winPaterns) {
-      let pos1 = btnPaterns[paterns[0]].innerText;
-      let pos2 = btnPaterns[paterns[1]].innerText;
-      let pos3 = btnPaterns[paterns[2]].innerText;   
-       if (pos1 != "" && pos2 != "" && pos3 != "") {
-        if (pos1 == pos2 && pos2 == pos3) {
-            console.log("Winner is " + pos1);
-            showwinner(pos1);
-        } 
-    }
-}
-
-};
-
-
-const disable = () => {
-    for (let button of btnPaterns) {
-        button.disabled = true;
-    }
-};
-
-
-const enable = () => {
-    for (let button of btnPaterns) {
-        button.disabled = false;
-        button.innerText = "";
-    }
-};
-
-newbtngame.addEventListener("click", reset);
-resetbtn.addEventListener("click", reset);
