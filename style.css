@@ -1,94 +1,42 @@
-* {
-    margin: 0;
-    padding: 0;
-}
-
 body {
-    background-color: #FDEB9E;
-}
-
-#heading {
-    height: 5rem;
+    background-color: #0A2947;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #06202B;
-    color: #7AE2CF;
 }
 
-.choices {
+h1 {
+    color: white;
+   
+}
+
+.login-form {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    gap: 5rem;
-    margin-top: 8rem;
+    gap: 60px;
+    height: 400px;
+    width: 400px;
+    color: #F3E4C9;
+    background-color: #8B5E3C;
+    border-radius: 4px;
+    border: 1px solid #ccc;
 }
 
-.choice {
-    height: 100px;
-    width: 100px;
-    transform: scale(1.5);
+.login-form input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
 }
 
-.choice:hover {
-    transform: scale(1.8);
-    transition: transform 0.3s ease;
+.login-form button {
+    width: 30%;
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+    background-color: #0A2947;
+    color: white;
     cursor: pointer;
-
-}
-
-.choice:active {
-    transform: scale(1.5);
-    transition: transform 0.3s ease;
-}
-
-img {
-    height: 100px;
-    width: 100px;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
-.board-score {
-    display: flex;
-    justify-content: center;
-    margin-top: 10rem;
-    gap: 3rem;
-    color: #077A7D;
-
-}
-
-.board-score .user p {
-    font-size: 2rem;
-    padding-left: 3rem;
-    
-}
-
-.board-score .computer p {
-    font-size: 2rem;
-    padding-left: 4.8rem;
-}
-
-.msg-container {
-    display: flex;
-    justify-content: center;
-    margin-top: 5rem;
-}
-
-.msg {
-    background-color: #06202B;
-    color: #FDEB9E;
-    height:  60px;
-    width: 20rem;
-    border-radius: 10px;
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-};
-
-.btn-reset {
-    background-color: #111844;
-    color: #4B5694;
-
 }
