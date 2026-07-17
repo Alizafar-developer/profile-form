@@ -1,42 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
 body {
-    background-color: #0A2947;
-    height: 100vh;
+    background-color: #2C3947;
+}
+
+.profile {
+    height: 20rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border: 1px solid #E0E0E0;
+    align-items: center;
+    gap: 5rem;
+}
+
+.profile-image {
+    height: 13rem;
+    width: 13rem;
+    background-color: #E0E0E0;
+    border-radius: 50%;
+    border: 1px solid #E0E0E0;
+    background-image: url('dp.jpg');
+    background-size: cover;
+}
+
+.profile h1{
+    color: #E0E0E0;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 3rem;
+}
+
+.box {
+    height: 4rem;
+    width: 4rem;
+    background-color: #0B1849;
+    color: #EBEDE3;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.count {
+    color: #E0E0E0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.btn {
     display: flex;
     justify-content: center;
     align-items: center;
+    height: 2rem;
+    width: 7rem;
+    gap: 2rem;
+    border-radius: 1rem;
+    background-color: #D90000;
+    color: #E0E0E0;
+    border: 1px solid #E0E0E0;
 }
 
-h1 {
-    color: white;
-   
-}
-
-.login-form {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 60px;
-    height: 400px;
-    width: 400px;
-    color: #F3E4C9;
-    background-color: #8B5E3C;
-    border-radius: 4px;
-    border: 1px solid #ccc;
-}
-
-.login-form input {
-    width: 80%;
-    padding: 10px;
-    border-radius: 4px;
-    border: 1px solid #ccc;
-}
-
-.login-form button {
-    width: 30%;
-    padding: 10px;
-    border-radius: 4px;
-    border: none;
-    background-color: #0A2947;
-    color: white;
+.btn:hover {
+    background-color: #E0E0E0;
+    color: #D90000;
     cursor: pointer;
+}
+
+.btn:active {
+    background-color: #D90000;
+    color: #E0E0E0;
+}
+
+.bio {
+    color: #E0E0E0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-right: 18rem;
+}
+
+.social-icon {
+    height: 16rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+}
+
+.git-hub {
+    background-color: #E0E0E0;
+    height: 8rem;
+    width: 8rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('github.jpg');
+    background-size: cover;
+    
+}
+
+.linkedln {
+    background-color: #E0E0E0;
+    height: 8rem;
+    width: 8rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('linkedln.jpg');
+    background-size: cover;
+}
+
+.instagram {
+    background-color: #E0E0E0;
+    height: 8rem;
+    width: 8rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('instagram.jpg');
+    background-size: cover;
+}
+
+.git-hub:hover, .linkedln:hover, .instagram:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.git-hub:active, .linkedln:active, .instagram:active {
+    transform: scale(1);
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
 }
